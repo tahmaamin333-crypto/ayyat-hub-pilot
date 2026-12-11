@@ -59,6 +59,18 @@ footer{color:var(--muted);font-size:13.5px;text-align:center;padding:18px 10px 0
 footer a{color:var(--purple-d)}
 .loading{color:var(--muted);text-align:center;padding:26px 0}
 .fb{display:flex;flex-wrap:wrap;gap:10px}
+.pin{margin:16px 0 0;border:2px solid var(--orange);background:#fffaf2;border-radius:var(--radius);padding:14px 16px}
+.pin .ph{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--warn);margin-bottom:6px}
+.pin b{font-size:18px}
+.pin p{margin:6px 0 10px;color:#4a4557}
+.pin .purl{display:block;direction:ltr;text-align:left;background:#fff;border:1px dashed #e3d6bd;border-radius:10px;padding:8px 10px;font-size:14px;color:var(--purple-d);word-break:break-all;margin-bottom:10px}
+.pin .pbtn{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;padding:8px 14px;border-radius:10px;font-weight:600}
+.fbfeed{margin:14px 0 0;border:1px solid var(--line);background:#fff;border-radius:var(--radius);overflow:hidden}
+.fbfeed-h{padding:10px 14px;background:var(--purple-l);color:var(--purple-d);font-weight:700;border-bottom:1px solid var(--line)}
+.fbfeed-body{display:flex;justify-content:center;padding:10px;min-height:120px}
+.fbfeed-body iframe{width:100%;max-width:500px;height:420px;border:0;overflow:hidden;background:#fff}
+.fbfeed-fb{padding:14px;color:var(--muted);text-align:center;font-size:15px}
+.fbfeed-foot{padding:0 14px 12px;font-size:15px}
 </style>
 </head>
 <body>
@@ -68,6 +80,23 @@ footer a{color:var(--purple-d)}
 </div></div>
 
 <div class="wrap">
+  <section class="pin" aria-label="إعلان ثابت">
+    <div class="ph">📌 إعلان ثابت</div>
+    <b>قسم التوجيه المالي والإداري بقى له موقع خاص بيه.</b>
+    <p>من هنا بتوصل لكل الأبواب والنماذج ومواعيد الجرد والتوريد، والقسم بيحدّث بياناته من مصادره الرسمية. احفظ اللينك ده عندك وابعته للمدارس.</p>
+    <code class="purl">https://tahmaamin333-crypto.github.io/ayyat-hub-pilot/finance/finance.html</code>
+    <a class="pbtn" href="./">افتح موقع القسم</a>
+  </section>
+
+  <section class="fbfeed" aria-label="أحدث منشورات فيسبوك">
+    <div class="fbfeed-h">📣 أحدث منشورات صفحة القسم على فيسبوك</div>
+    <div class="fbfeed-body">
+      <iframe id="fbframe" title="منشورات صفحة مستشارك الموجه المالي والاداري" src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2F61590376295918&tabs=timeline&width=500&height=420&small_header=true&adapt_container_width=true&hide_cover=true&show_facepile=false" scrolling="no" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+      <div class="fbfeed-fb" id="fbfb" hidden>المنشورات مش ظاهرة دلوقتي (فيسبوك مش بيحمّل من الشبكة دي، أو الصفحة مقفولة). افتح الصفحة من اللينك تحت.</div>
+    </div>
+    <div class="fbfeed-foot"><a href="https://www.facebook.com/61590376295918" target="_blank" rel="noopener">افتح صفحة «مستشارك الموجه المالي والاداري» على فيسبوك ←</a></div>
+  </section>
+
   <section class="hero">
     <h1>التوجيه المالي والإداري</h1>
     <div class="sub" id="sub">قسم داخل بوابة إدارة العياط التعليمية</div>
@@ -155,6 +184,13 @@ footer a{color:var(--purple-d)}
     });
   }
   boot();
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('fbframe'), fb=document.getElementById('fbfb'), ok=false;
+  if(f){ f.addEventListener('load', function(){ ok=true; }); }
+  setTimeout(function(){ if(!ok && fb){ fb.hidden=false; if(f) f.style.display='none'; } }, 9000);
 })();
 </script>
 </body>
