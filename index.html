@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مركز أقسام إدارة العياط التعليمية — نسخة تجريبية</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#5b2a9e;--purple-d:#3f1c72;--purple-l:#f1ecfa;--orange:#f08a24;--ink:#1d1b26;--muted:#6b6880;--bg:#f5f4f9;--card:#fff;--line:#e5e2ef;--ok:#137a4b;--warn:#a35a00;--radius:16px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Naskh Arabic",system-ui,"Segoe UI",Tahoma,Arial,sans-serif;font-size:17px;line-height:1.75}
+a{color:var(--purple-d)}
+.top{background:var(--purple);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.top .in{max-width:1050px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:19px}
+.logo{width:34px;height:34px;border-radius:50%;background:#fff;color:var(--purple);display:grid;place-items:center;font-weight:700}
+.wrap{max-width:1050px;margin:0 auto;padding:18px 16px 60px}
+.note{background:#fff7e8;border:1px solid #f3d9a8;color:#7a4a00;border-radius:var(--radius);padding:12px 16px;margin:16px 0}
+h1{font-size:26px;margin:18px 0 6px}
+h2{font-size:21px;margin:28px 0 10px;color:var(--purple-d)}
+p.lead{color:var(--muted);margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.card b{font-size:18px}
+.card small{color:var(--muted)}
+.badge{align-self:flex-start;font-size:13px;padding:2px 10px;border-radius:999px;border:1px solid}
+.b-live{color:var(--ok);border-color:#bfe3d0;background:#eefaf3}
+.b-portal{color:var(--purple-d);border-color:#d9cdf0;background:var(--purple-l)}
+.b-hold{color:var(--warn);border-color:#f0dcb4;background:#fff7e8}
+.btn{display:inline-block;background:var(--purple);color:#fff;text-decoration:none;padding:9px 16px;border-radius:12px;font-weight:600}
+.btn.alt{background:#fff;color:var(--purple-d);border:1px solid var(--line)}
+.win{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.win .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:var(--purple-l);border-bottom:1px solid var(--line);flex-wrap:wrap}
+.win iframe{display:block;width:100%;height:560px;border:0;background:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+th{background:var(--purple-l);color:var(--purple-d);font-weight:600}
+tr:last-child td{border-bottom:0}
+footer{margin-top:34px;color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="brand" href="./"><span class="logo">ع</span> مركز أقسام إدارة العياط التعليمية</a>
+  <a class="btn alt" href="https://tahmaamin333-crypto.github.io/elayat-education/">البوابة الرسمية</a>
+</div></div>
+<div class="wrap">
+  <div class="note"><b>نسخة تجريبية.</b> دي صفحة اختبار للفكرة: البوابة تبقى المدخل، وكل قسم يبقى موقع صغير مستقل بأدواته. البوابة الرسمية ومواقع الأقسام زي ما هي، ومفيش أي تغيير اتعمل فيها.</div>
+
+  <h1>الأقسام من مكان واحد</h1>
+  <p class="lead">كل قسم بيشتغل لوحده، والبوابة بتفتحه. القسم اللي جاهز بيظهر هنا كنافذة كاملة، والأقسام اللي على البوابة بتفتح على صفحاتها، والأقسام المحمية مالهاش لينك عام.</p>
+
+  <h2>نافذة القسم: التوجيه المالي والإداري</h2>
+  <div class="win">
+    <div class="bar">
+      <b>التوجيه المالي والإداري</b>
+      <span>
+        <a class="btn" href="finance/finance.html" target="_blank" rel="noopener">افتح في نافذة كاملة</a>
+        <a class="btn alt" href="https://tahmaamin333-crypto.github.io/elayat-education/finance.html" target="_blank" rel="noopener">النسخة الحالية المنشورة</a>
+      </span>
+    </div>
+    <iframe src="finance/finance.html" title="التوجيه المالي والإداري" loading="lazy"></iframe>
+  </div>
+
+  <h2>باقي الأقسام</h2>
+  <div class="grid">
+    <div class="card"><span class="badge b-live">جاهز للتجربة</span><b>التوجيه المالي والإداري</b><small>نافذة مستقلة بأدواتها، وبتقرا بياناتها من ملف واحد.</small><a href="finance/finance.html">افتح القسم</a></div>
+    <div class="card"><span class="badge b-portal">على البوابة</span><b>المتابعة</b><small>صفحة موجودة على البوابة الرسمية.</small><a href="https://tahmaamin333-crypto.github.io/elayat-education/index.html#/role/follow" target="_blank" rel="noopener">افتح على البوابة</a></div>
+    <div class="card"><span class="badge b-portal">على البوابة</span><b>التخطيط</b><small>صفحة موجودة على البوابة الرسمية.</small><a href="https://tahmaamin333-crypto.github.io/elayat-education/index.html#/role/plan" target="_blank" rel="noopener">افتح على البوابة</a></div>
+    <div class="card"><span class="badge b-portal">على البوابة</span><b>شؤون العاملين</b><small>صفحة موجودة على البوابة الرسمية.</small><a href="https://tahmaamin333-crypto.github.io/elayat-education/index.html#/role/hr" target="_blank" rel="noopener">افتح على البوابة</a></div>
+    <div class="card"><span class="badge b-portal">على البوابة</span><b>تنسيق المعلمين</b><small>صفحة موجودة على البوابة الرسمية.</small><a href="https://tahmaamin333-crypto.github.io/elayat-education/index.html#/teachers" target="_blank" rel="noopener">افتح على البوابة</a></div>
+    <div class="card"><span class="badge b-portal">على البوابة</span><b>تنسيق الإداريين</b><small>صفحة موجودة على البوابة الرسمية.</small><a href="https://tahmaamin333-crypto.github.io/elayat-education/index.html#/admins" target="_blank" rel="noopener">افتح على البوابة</a></div>
+    <div class="card"><span class="badge b-portal">على البوابة</span><b>العلاقات العامة</b><small>صفحة موجودة على البوابة الرسمية.</small><a href="https://tahmaamin333-crypto.github.io/elayat-education/index.html#/pr" target="_blank" rel="noopener">افتح على البوابة</a></div>
+    <div class="card"><span class="badge b-portal">على البوابة</span><b>الصرف والحوافز</b><small>صفحة موجودة على البوابة الرسمية.</small><a href="https://tahmaamin333-crypto.github.io/elayat-education/index.html#/pay" target="_blank" rel="noopener">افتح على البوابة</a></div>
+    <div class="card"><span class="badge b-portal">على البوابة</span><b>المدارس</b><small>صفحة موجودة على البوابة الرسمية.</small><a href="https://tahmaamin333-crypto.github.io/elayat-education/index.html#/role/school" target="_blank" rel="noopener">افتح على البوابة</a></div>
+    <div class="card"><span class="badge b-hold">محمي — مش هيتنشر</span><b>الشؤون القانونية</b><small>بياناتها مش هتتحط على موقع عام. تفتح من داخل النظام بعد تسجيل دخول.</small></div>
+    <div class="card"><span class="badge b-hold">محمي — مش هيتنشر</span><b>الحسابات والماهيات</b><small>أرقام مالية شخصية — ممنوع تظهر على موقع عام.</small></div>
+    <div class="card"><span class="badge b-hold">محمي — مش هيتنشر</span><b>المعاشات</b><small>بيانات شخصية — تفتح من داخل النظام بعد تسجيل دخول.</small></div>
+    <div class="card"><span class="badge b-hold">محمي — مش هيتنشر</span><b>الطلاب وأولياء الأمور</b><small>صفحات عامة للمعلومات بس، من غير أي بيانات شخصية.</small></div>
+    <div class="card"><span class="badge b-portal">مخطط — إعلانات بس</span><b>إعلانات الصرف والاستحقاقات</b><small>مواعيد صرف المرتبات والحوافز ومستحقات الأجر والحصة. إعلانات القسم بعد تأكيدها — مش بوابة دفع ولا تحصيل.</small></div>
+  </div>
+
+  <h2>إعلانات الصرف — شكل الإعلان (بيانات تجريبية)</h2>
+  <p class="lead">القسم ده مش بوابة دفع. وظيفته يعلن مواعيد استحقاق الموظفين بعد ما القسم يأكدها، وكل إعلان بيبان بحالته ومصدره. الأمثلة تحت تجريبية بالكامل: مفيش أسماء ولا أرقام ولا مواعيد حقيقية.</p>
+  <div class="grid">
+    <div class="card"><span class="badge b-hold">مسودة — مش منشورة</span><b>مرتبات شهر (تجريبي)</b><small>الحالة: مسودة داخلية. المصدر: لم يتأكد بعد. اليوم: يحدده القسم. مش بيظهر لحد ما يتأكد.</small></div>
+    <div class="card"><span class="badge b-live">مؤكد من القسم</span><b>حوافز (مثال تجريبي)</b><small>الحالة: مؤكد. المصدر: القسم. اليوم: مكتوب زي ما القسم قاله بالحرف. أي تعديل بيرجع الإعلان مسودة تاني.</small></div>
+    <div class="card"><span class="badge b-hold">فردي — مش على الصفحة</span><b>استكمال بيانات</b><small>لو موظف محتاج يستكمل بياناته، التواصل معاه على الخاص. مفيش نشر أسماء ولا طلب بيانات حساسة على صفحة عامة.</small></div>
+  </div>
+
+  <h2>الفكرة باختصار</h2>
+  <table>
+    <tr><th>الحاجة</th><th>بتيجي منين</th></tr>
+    <tr><td>شكل القسم وأدواته</td><td>ملفات القسم نفسه (صفحة + بيانات). القسم بيشتغل لوحده من غير ما نلمس البوابة.</td></tr>
+    <tr><td>الرجوع للبوابة والتنقل بين الأقسام</td><td>روابط ثابتة للبوابة الرسمية، عشان تشتغل من أي مكان.</td></tr>
+    <tr><td>المستجدات والأخبار</td><td>من البوابة. لو المصدر مش موجود، نوافذ القسم بتفضل زي ما هي ومبتتفضاش.</td></tr>
+    <tr><td>البيانات المحمية</td><td>ملفات خاصة برة الموقع العام، والقسم بيفتح بعد تسجيل دخول بس.</td></tr>
+  </table>
+
+  <footer>صفحة تجريبية للاختبار — <a href="https://tahmaamin333-crypto.github.io/elayat-education/">ارجع للبوابة الرسمية</a></footer>
+</div>
+</body>
+</html>
