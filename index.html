@@ -34,6 +34,9 @@ p.lead{color:var(--muted);margin:0 0 8px}
 .win{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
 .win .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:var(--purple-l);border-bottom:1px solid var(--line);flex-wrap:wrap}
 .win iframe{display:block;width:100%;height:560px;border:0;background:#fff}
+.win-mobile{display:none;padding:14px 16px;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.win-mobile p{margin:0;color:var(--muted);flex:1 1 200px}
+@media (max-width:760px){.win-frame{display:none}.win-mobile{display:flex}}
 table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
 th{background:var(--purple-l);color:var(--purple-d);font-weight:600}
@@ -61,7 +64,8 @@ footer{margin-top:34px;color:var(--muted);font-size:15px}
         <a class="btn alt" href="https://tahmaamin333-crypto.github.io/elayat-education/finance.html" target="_blank" rel="noopener">النسخة الحالية المنشورة</a>
       </span>
     </div>
-    <iframe src="finance/finance.html" title="التوجيه المالي والإداري" loading="lazy"></iframe>
+    <div class="win-frame"><iframe src="finance/finance.html" title="التوجيه المالي والإداري" loading="lazy"></iframe></div>
+    <div class="win-mobile"><p>نافذة القسم مش بتتفتح جوه الصفحة على الموبايل عشان مفيش تمرير جوه تمرير. افتحه في صفحته.</p><a class="btn" href="finance/finance.html">افتح القسم</a></div>
   </div>
 
   <h2>باقي الأقسام</h2>
